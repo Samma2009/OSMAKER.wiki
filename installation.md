@@ -1,4 +1,4 @@
-to download osmaker click this link or download it from the release page of github
+to download osmaker click this [link](https://osmaker.teleporthq.app/download) or download it from the release page of github
 
 DEPENDECIES:
 - nasm
