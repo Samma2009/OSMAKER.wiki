@@ -6,7 +6,7 @@ what is OS Maker:
 Articles:
 - [Install OS Maker](https://github.com/Samma2009/OSMAKER/wiki/installation)
 - [Login to/Signup for OS Maker](https://github.com/Samma2009/OSMAKER/wiki/Account-Management)
-- [Your first OS](https://github.com/Samma2009/OSMAKER/wiki/Account-Management)
+- [Your first OS](https://github.com/Samma2009/OSMAKER/wiki/Your-first-OS)
 ### Everything below are functionalities not added yet to OS Maker
 - basic blocks
 - compiling youre firt project
