@@ -1,11 +1,11 @@
-# OSMAKER wiki
+# OS Maker wiki
 
-what is osmaker:
- - osmaker is a way to create oses in a nodes environment
+what is OS Maker:
+ - OS Maker is a way to create OSes in a nodes environment
 
 Articles:
-- [installing osmaker and dependencies](https://github.com/Samma2009/OSMAKER/wiki/installation)
-- creating an account
+- [Install OS Maker](https://github.com/Samma2009/OSMAKER/wiki/installation)
+- [Login to/Signup for OS Maker](https://github.com/Samma2009/OSMAKER/wiki/account-creation)
 - creating youre first project
 - basic blocks
 - compiling youre firt project
