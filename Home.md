@@ -5,7 +5,7 @@ what is OS Maker:
 
 Articles:
 - [Install OS Maker](https://github.com/Samma2009/OSMAKER/wiki/installation)
-- [Login to/Signup for OS Maker](https://github.com/Samma2009/OSMAKER/wiki/account-creation)
+- [Login to/Signup for OS Maker](https://github.com/Samma2009/OSMAKER/wiki/Account-Management)
 - creating youre first project
 - basic blocks
 - compiling youre firt project
